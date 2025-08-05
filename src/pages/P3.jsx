@@ -1,4 +1,7 @@
-// P3.jsx
+import Contador from "../components/Contador.jsx";
+
 export default function P3() {
-  return <div className="p-4 bg-yellow-100">Esta es la página 3 con sus componentes</div>;
+  return <div className="p-4 ">
+    <Contador />
+  </div>;
 }

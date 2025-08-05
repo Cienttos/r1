@@ -1,5 +1,5 @@
 import React from 'react';
-import './index.css'; // Importing Tailwind CSS styles
+import './index.css'; 
 import Ejercicios from './components/Ejercicios';
 
 function App() {

@@ -1,4 +1,13 @@
-// P2.jsx
+import {Card} from "../components/ui.jsx";
+import fc from "../img/fc.png"
+
 export default function P2() {
-  return <div className="p-4 bg-green-100">Esta es la página 2 con sus componentes</div>;
+  return <div className="p-4">
+    <Card
+        name="Facundo"
+        lastname="Cientofante"
+        img={fc}
+        profession="Desarrollador Web"
+      />
+  </div>;
 }
